@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pokémon Gallery</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Top bar -->
+  <div class="top-bar">
+    <span class="site-name">Pokémon Gallery</span>
+  </div>
+
+  <!-- Header -->
+<header class="sky-header">
+  <div class="header-content">
+    <!-- Logo interativo -->
+    <img src="img/logo-pokemon.jpg" alt="Pokémon Logo" class="logo-img">
+
+    <!-- Título e slogan -->
+    <h1 class="logo">Pokémon Characters</h1>
+    <p class="tagline">Discover your favorite Pokémon</p>
+
+    <!-- Barra de busca -->
+    <div class="search-bar">
+      <input 
+        id="searchInput" 
+        type="text" 
+        placeholder="Search Pokémon..." 
+        autocomplete="off" 
+      />
+      <span id="charCount" class="char-count">0 Pokémon</span>
+      <button onclick="searchCharacter()">Search</button>
+    </div>
+  </div>
+</header>
+
+
+  <!-- Cards Section -->
+  <section class="characters-section">
+    <div id="cards" class="cards-grid"></div>
+    <button id="loadMore" class="load-more-btn">Load More</button>
+  </section>
+
+  <footer class="footer">
+    <p>Pokémon Gallery – Frontend Project</p>
+    <p>Developed by Jovana – 2025</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
